@@ -17,10 +17,13 @@ This project documents my work deploying an instructor-provided PHP web applicat
 - Used the supplied database with the application.
 - Made the website accessible through the server’s IP address and port.
   
- ## Database Setup and Troubleshooting
+## Database Setup and Troubleshooting
 I imported the database provided by my instructor into MariaDB and configured the PHP application to connect to it on my
 local Red Hat Linux server. During deployment, I resolved a database connection issue and verified that I could open the
 application in my browser.
+
+## Application Screenshot
+![Shopping Portal homepage running on localhost](./homepage.png)
 
 ## Project Documentation
 This repository focuses on my deployment steps, configuration explanations, and troubleshooting notes. Any configuration examples use placeholders instead of real credentials.
