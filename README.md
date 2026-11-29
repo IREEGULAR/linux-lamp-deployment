@@ -1,6 +1,8 @@
-# linux-lamp-deployment
-Documentation of deploying an instructor-provided PHP and database application on Red Hat Linux using Apache and MariaDB.
 # Local LAMP Deployment on Red Hat Linux
+Documentation of deploying an instructor-provided PHP and database application on Red Hat Linux using Apache and MariaDB.
+
+## Overview
+I deployed an instructor-provided PHP shopping portal on a local Red Hat Enterprise Linux server. I configured Apache to serve the application, connected it to MariaDB, and verified that the homepage loaded in my browser.
 
 ## Technologies
 - Red Hat Linux
